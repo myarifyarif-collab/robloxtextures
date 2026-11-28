@@ -21,7 +21,7 @@
 			<token name="ControlMode">1</token>
 			<string name="DefaultCameraID"></string>
 			<bool name="DefinesCapabilities">false</bool>
-			<int name="FramerateCap">60</int>
+			<int name="FramerateCap">999</int>
 			<bool name="Fullscreen">false</bool>
 			<float name="GamepadCameraSensitivity">0.519999981</float>
 			<int name="GraphicsQualityLevel">1</int>
